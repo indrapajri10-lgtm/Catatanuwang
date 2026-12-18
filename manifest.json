@@ -1,0 +1,11 @@
+{
+  "name": "CatatUang - Pengeluaran Harian",
+  "short_name": "CatatUang",
+  "description": "Aplikasi pencatat pemasukan, pengeluaran, saldo awal, dan sisa saldo.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a"
+}
